@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Ahasan-02/leetCodeSubmission/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1470-shuffle-the-array](https://github.com/Ahasan-02/leetCodeSubmission/tree/master/1470-shuffle-the-array) |
 ## Two Pointers
 |  |
 | ------- |
